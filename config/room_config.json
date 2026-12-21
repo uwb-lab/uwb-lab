@@ -1,0 +1,27 @@
+{
+  "units": 2,
+  "room": { "lx": 4.064, "ly": 9.400, "lz": 2.800 },
+  "lab_ip": "192.168.1.10",
+  "drone_ip": "192.168.1.20",
+  "udp_port": 5601,
+  "http_csv_port": 8080,
+  "serial_a0": "/dev/ttyACM0",
+  "serial_a255": "/dev/ttyACM1",
+  "baud_rate": 115200,
+  "ref_anchor_idx": 0,
+  "default_drone_z": 1.168,
+  "lock_drone_z": false,
+  "cross_wall": false,
+  "auto_jitter_excl": false,
+  "jitter_thresh_cm": 35.0,
+  "save_file": "uwb_restore.csv",
+  "term_buf_lines": 100,
+  "csv_dump_sec": 1,
+  "anchors": [
+    { "name": "A0", "x": 2.466, "y": 0.559, "z": 1.346, "pin_xy": true,  "lock_z": true, "ant_delay_cm": 10.0 },
+    { "name": "A1", "x": 1.219, "y": 8.903, "z": 1.626, "pin_xy": true,  "lock_z": true, "ant_delay_cm": 0.0  },
+    { "name": "A2", "x": 1.233, "y": 3.107, "z": 0.559, "pin_xy": false, "lock_z": true, "ant_delay_cm": 6.0  },
+    { "name": "A3", "x": 2.464, "y": 8.877, "z": 2.139, "pin_xy": true,  "lock_z": true, "ant_delay_cm": 0.0  },
+    { "name": "A4", "x": 3.736, "y": 1.880, "z": 1.280, "pin_xy": true,  "lock_z": true, "ant_delay_cm": 10.6 }
+  ]
+}

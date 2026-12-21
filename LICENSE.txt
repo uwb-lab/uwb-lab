@@ -1,0 +1,20 @@
+Creative Commons Attribution–NonCommercial–NoDerivatives 4.0 International (CC BY-NC-ND 4.0)
+https://creativecommons.org/licenses/by-nc-nd/4.0/
+
+License & Safety Disclaimers
+============================
+
+1. CC BY-NC-ND 4.0 License
+All documentation, C11 source bundles, and binary DWM1001 firmware packages are released under CC BY-NC-ND 4.0:
+non-commercial use only, proper attribution required (UWB Lab / https://uwb-lab.com), and no modified
+redistribution without written permission (admin@uwb-lab.com).
+
+2. Use Strictly at Your Own Risk — Zero Liability
+Everything is provided strictly "AS IS" without warranty of any kind. The author and contributors assume
+absolutely no responsibility or liability for hardware damage, RF compliance, flight crashes, data loss,
+property damage, or personal injury.
+
+3. Thorough Static Environment Check Required
+Thoroughly inspect and verify both software and hardware in a completely static bench and room environment
+(confirming all 6 flashed DWM1001 IDs 0-4 and 5/255, wiring, anchor survey, and stationary pose stability)
+before any dynamic movement or flight testing.

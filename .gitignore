@@ -1,0 +1,10 @@
+build/
+*.o
+*.d
+*.bak
+.DS_Store
+csv/*.png
+csv/*.csv
+uwb_restore.csv
+fw/*.hex
+!fw/README_FW.txt
